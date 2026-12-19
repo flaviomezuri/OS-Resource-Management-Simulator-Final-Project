@@ -1,1 +1,1 @@
-# Main entry point for the OS Resource Management Simulator
+# Round Robin CPU scheduling implementation
